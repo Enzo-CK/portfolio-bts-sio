@@ -45,7 +45,7 @@
         --secondary: #7000ff;
         --success: #00ff66;
         --text: #e2e8f0;
-        --muted: #64748b;
+        --muted: #8b9bb1;
         --border: rgba(0, 240, 255, 0.2);
         --border-hover: rgba(0, 240, 255, 0.8);
         --font-mono: 'Fira Code', monospace;
@@ -687,8 +687,9 @@
         font-size: 0.85rem;
     }
 
-    @media (max-width: 768px) {
-        .menu-btn { display: block; }
+    @media (max-width: 1250px) {
+        .navbar { padding: 1rem 1.5rem; }
+        .menu-btn { display: block; margin-left: auto; }
         .nav-links {
             display: none;
             flex-direction: column;
@@ -734,7 +735,7 @@
     <header>
         <div class="container navbar">
             <div class="logo">ENZO.CECCARELLI_</div>
-            <button class="menu-btn" id="menu-toggle" aria-label="Menu principal"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></button>
+            <button class="menu-btn" id="menu-toggle" aria-label="Menu principal" aria-expanded="false" aria-controls="nav-links"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></button>
             <nav aria-label="Navigation principale">
                 <ul class="nav-links" id="nav-links">
                     <li><a href="#accueil">/Accueil</a></li>
@@ -743,7 +744,7 @@
                     <li><a href="#competences">/Compétences</a></li>
                     <li><a href="#certifications">/Certifications</a></li>
                     <li><a href="#projets">/Projets</a></li>
-                    <li><a href="#epreuve-e4">/E5-E4</a></li>
+                    <li><a href="#epreuve-e5">/E5</a></li>
                     <li><a href="#veille">/Veille</a></li>
                     <li><a href="#contact">/Contact</a></li>
                     <li><a href="https://www.linkedin.com/in/enzo-ceccarelli-891436324" target="_blank" rel="noopener noreferrer" class="nav-social" aria-label="Profil LinkedIn d'Enzo Ceccarelli" title="LinkedIn Profile"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
@@ -760,7 +761,7 @@
                 <h1 class="hero-title">Enzo Ceccarelli</h1>
                 <p class="hero-subtitle">[BTS SIO Option SISR]</p>
                 <p style="max-width: 650px; color: var(--muted); font-size: 1.1rem; margin-bottom: 2rem;">
-                    Technicien Systèmes, Réseaux et Sécurité en alternance au 3ᵉ Régiment d'Hélicoptères de Combat (3RHC). Spécialisé dans le déploiement d'infrastructures, la gestion de parc et le hardening.
+                    Technicien Systèmes, Réseaux et Sécurité en alternance au 3ᵉ Régiment d'Hélicoptères de Combat (3RHC). Spécialisé dans le déploiement d'infrastructures, la gestion de parc et le support utilisateur.
                 </p>
                 <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
                     <a href="#projets" class="btn btn-primary"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg> Explorer les travaux</a>
@@ -837,15 +838,12 @@
                             <li>Windows Server (AD DS, DNS, DHCP)</li>
                             <li>Linux (Ubuntu, Debian)</li>
                             <li>Gestion des privilèges</li>
-                            <li>Hardening d'OS</li>
                         </ul>
                     </div>
                     <div class="skill-card">
                         <h4><svg class="icon" aria-hidden="true"><use href="#i-layer-group"/></svg> Virtualisation</h4>
                         <ul>
                             <li>VMware ESXi / Workstation</li>
-                            <li>VirtualBox</li>
-                            <li>Virtual Switches & Snapshots</li>
                         </ul>
                     </div>
                     <div class="skill-card">
@@ -977,10 +975,10 @@
             </div>
         </section>
 
-        <!-- EPREUVE E4 / E5 -->
-        <section id="epreuve-e4">
+        <!-- EPREUVE E5 -->
+        <section id="epreuve-e5">
             <div class="container">
-                <h2 class="section-title">Portefeuille BTS SIO (Épreuves E4 / E5)</h2>
+                <h2 class="section-title">Portefeuille BTS SIO (Épreuve E5)</h2>
                 <div class="card">
                     <h3>Tableau de Synthèse Référentiel SISR</h3>
                     <p style="margin: 1rem 0; color: var(--muted);">
@@ -1002,20 +1000,20 @@
                         <h3><svg class="icon" style="color:var(--primary);" aria-hidden="true"><use href="#i-rss"/></svg> Flux & Méthodologie</h3>
                         <p style="margin-top:10px; color: var(--muted); font-size: 0.9rem;">Automatisation de la collecte d'informations sur les vulnérabilités et correctifs de sécurité :</p>
                         <ul style="margin-top: 10px; font-size: 0.85rem; color: var(--muted); padding-left: 20px;">
-                            <li>Feedly (Flux RSS spécialisés cybersécurité)</li>
-                            <li>Alertes CERT-FR & Publications ANSSI</li>
                             <li>Médiathèque technique IT-Connect & ZDNet</li>
+                            <li>Alertes CERT-FR & Publications ANSSI</li>
+                            <li>Feedly (Flux RSS spécialisés cybersécurité)</li>
                         </ul>
                     </div>
                     <div class="card">
-                        <h3><svg class="icon" style="color:var(--primary);" aria-hidden="true"><use href="#i-user-shield"/></svg> Sujet : Hardening & Accès</h3>
+                        <h3><svg class="icon" style="color:var(--primary);" aria-hidden="true"><use href="#i-laptop-code"/></svg> Sujet : Migrer de Windows 10 à Windows 11</h3>
                         <div style="margin-top: 10px;">
-                            <span class="tag">Moindre Privilège</span>
-                            <span class="tag">Authentification MFA</span>
-                            <span class="tag">Patch Management</span>
+                            <span class="tag">Compatibilité TPM 2.0</span>
+                            <span class="tag">Fin de support</span>
+                            <span class="tag">Gestion de parc</span>
                         </div>
                         <p style="margin-top:15px; color: var(--muted); font-size: 0.9rem;">
-                            Étude des méthodes de **durcissement des systèmes d'exploitation (Windows/Linux)** et de la **sécurisation des contrôles d'accès** en entreprise pour prévenir la propagation d'attaques.
+                            Le support standard de Windows 10 a pris fin le 14 octobre 2025. Je suis la façon dont les organisations migrent leur parc vers Windows 11 : compatibilité du matériel, mises à jour de sécurité payantes (ESU) pour les postes restants et nouvelles versions de Windows 11.
                         </p>
                     </div>
                 </div>
@@ -1168,7 +1166,13 @@
         // Responsive Navigation Menu
         const menuToggle = document.getElementById('menu-toggle');
         const navLinks = document.getElementById('nav-links');
-        menuToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+        function toggleMenu(open) {
+            navLinks.classList.toggle('active', open);
+            menuToggle.setAttribute('aria-expanded', open);
+        }
+        menuToggle.addEventListener('click', () => toggleMenu(!navLinks.classList.contains('active')));
+        // Le menu se referme dès qu'une rubrique est choisie
+        navLinks.addEventListener('click', (e) => { if (e.target.closest('a')) toggleMenu(false); });
 
         /* ---------- FENÊTRES (mentions légales, cookies) ---------- */
         document.addEventListener('click', (e) => {
@@ -1385,7 +1389,9 @@
 
                 const wide = width > 900;
                 radius = wide ? Math.min(320, height * 0.37, width * 0.21) : Math.min(300, width * 0.55);
-                centerX = width * (wide ? 0.77 : 0.5);
+                // Sur grand écran, le globe reste à droite du texte d'accueil (650 px), quitte à dépasser du bord
+                const textEnd = Math.max(0, (width - 1200) / 2) + 24 + 650;
+                centerX = wide ? Math.max(width * 0.77, textEnd + 20 + radius) : width * 0.5;
                 centerY = height * (wide ? 0.53 : 0.9); // sur mobile, il se lève sous le texte
                 backdrop = paintBackdrop(ratio);
                 updateOpacity();
